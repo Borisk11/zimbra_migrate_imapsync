@@ -1,0 +1,5 @@
+# One account per line: full address or just the local part.
+# Одна учётная запись на строку: полный адрес или только локальная часть.
+# Lines starting with # and empty lines are ignored / Строки с # и пустые игнорируются.
+ivan
+petr@example-old.com

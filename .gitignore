@@ -1,0 +1,9 @@
+# Real secrets and account lists — never commit / Секреты и списки аккаунтов — не коммитить
+imapsync_zimbra.conf
+users.txt
+creds/
+migrate_logs/
+*.log
+
+# Locally installed imapsync / Локально установленный imapsync
+imapsync/

@@ -1,0 +1,25 @@
+# imapsync / Zimbra migration config template
+# Шаблон конфигурации миграции Zimbra
+#
+# EN: Copy to /root/imapsync_zimbra.conf, set real values, chmod 600.
+#     NEVER commit the real file — it contains a temporary password.
+# RU: Скопируйте в /root/imapsync_zimbra.conf, заполните реальные значения,
+#     chmod 600. НИКОГДА не коммитьте реальный файл — там временный пароль.
+
+# Source IMAP server / Исходный IMAP-сервер
+SRC_HOST="mail.example-old.com"
+SRC_PORT=993
+
+# Destination IMAP server / Целевой IMAP-сервер (localhost on destination Zimbra)
+DST_HOST="localhost"
+DST_PORT=993
+
+# Domains used to build addresses / Домены для формирования адресов
+SRC_DOMAIN="example-old.com"
+DST_DOMAIN="example.com"
+
+# SSH target on the source server (key auth must work) / SSH на исходном сервере
+SRC_SSH="root@mail.example-old.com"
+
+# TEMPORARY password used only while imapsync runs / ВРЕМЕННЫЙ пароль только на время синхронизации
+MASTER_PASSWORD="CHANGE_ME_STRONG_TEMP_PASSWORD"
